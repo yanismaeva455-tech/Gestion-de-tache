@@ -8,7 +8,7 @@ $fichiers = array_merge(
     glob(__DIR__ . '/*.php')
 );
 
-$erreurs = 0
+$erreurs = 0;
 
 foreach ($fichiers as $fichier) {
     try {
