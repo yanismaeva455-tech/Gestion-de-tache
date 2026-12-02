@@ -1,0 +1,29 @@
+[
+    {
+        "id": 1,
+        "titre": "Créer le tableau de bord",
+        "description": "Développer la page principale de l'application",
+        "priorite": "haute",
+        "statut": "en_cours",
+        "date_echeance": "2026-12-10",
+        "created_at": "2026-12-02"
+    },
+    {
+        "id": 2,
+        "titre": "Créer le système de connexion",
+        "description": "Préparer la connexion des utilisateurs",
+        "priorite": "moyenne",
+        "statut": "a_faire",
+        "date_echeance": "2026-12-15",
+        "created_at": "2026-12-02"
+    },
+    {
+        "id": 3,
+        "titre": "Tester les fonctionnalités",
+        "description": "Vérifier les fonctionnalités de l'application",
+        "priorite": "basse",
+        "statut": "terminee",
+        "date_echeance": "2026-12-20",
+        "created_at": "2026-12-02"
+    }
+]
