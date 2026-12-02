@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes tâches</title>
+</head>
+<body>
+
+    <header>
+        <h1>Mes tâches</h1>
+
+        <nav>
+            <a href="../index.html">Accueil</a>
+            <a href="dashboard.html">Dashboard</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <h2>Ajouter une tâche</h2>
+
+        <form>
+            <label for="titre">Titre de la tâche :</label>
+            <input type="text" id="titre" name="titre"
+                   placeholder="Entrer le titre">
+
+            <br><br>
+
+            <label for="description">Description :</label>
+            <textarea id="description" name="description"
+                      placeholder="Description de la tâche"></textarea>
+
+            <br><br>
+
+            <label for="date">Date limite :</label>
+            <input type="date" id="date" name="date">
+
+            <br><br>
+
+            <label for="priorite">Priorité :</label>
+            <select id="priorite" name="priorite">
+                <option value="basse">Basse</option>
+                <option value="moyenne">Moyenne</option>
+                <option value="haute">Haute</option>
+            </select>
+
+            <br><br>
+
+            <button type="submit">Ajouter</button>
+        </form>
+
+        <h2>Liste des tâches</h2>
+
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Titre</th>
+                    <th>Description</th>
+                    <th>Date limite</th>
+                    <th>Priorité</th>
+                    <th>Statut</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Exemple de tâche</td>
+                    <td>Préparer le projet</td>
+                    <td>2026-12-10</td>
+                    <td>Haute</td>
+                    <td>En cours</td>
+                    <td>
+                        <button type="button">Modifier</button>
+                        <button type="button">Supprimer</button>
+                        <button type="button">Terminer</button>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+    </main>
+
+</body>
+</html>
+
