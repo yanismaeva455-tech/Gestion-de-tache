@@ -33,13 +33,3 @@ jobs:
       - name: Tests
         run: php tests/run.php
 
-  build:
-    needs: tests
-    runs-on: ubuntu-latest
-
-    steps:
-      - uses: actions/checkout@v6
-
-      - name: Build Docker
-        run: docker build -t taskflow:latest .
-
