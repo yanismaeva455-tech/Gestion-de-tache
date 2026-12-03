@@ -73,9 +73,15 @@ jobs:
           cache-from: type=gha
           cache-to: type=gha,mode=max
 
-      - name: Créer la GitHub Release
+      - name: Sauvegarder l'image Docker en archive tar
+        run: |
+          docker pull ghcr.io/${{ github.repository }}:${{ steps.meta.outputs.VERSION }}
+          docker save -o taskflow-${{ steps.meta.outputs.VERSION }}.tar ghcr.io/${{ github.repository }}:${{ steps.meta.outputs.VERSION }}
+
+      - name: Créer la GitHub Release avec l'image Docker
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ steps.meta.outputs.VERSION }}
           name: Release ${{ steps.meta.outputs.VERSION }}
           generate_release_notes: true
+          files: taskflow-${{ steps.meta.outputs.VERSION }}.tar
